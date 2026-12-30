@@ -1,8 +1,7 @@
-# Python virtual environments
+# Python environments
 .venv/
 .venv-st/
 venv/
-env/
 
 # Python cache
 __pycache__/
@@ -10,9 +9,13 @@ __pycache__/
 
 # Environment variables
 .env
+.env.*
+
+# Vector database
+chroma_db/
+
+# IDE
+.vscode/
 
 # Mac
 .DS_Store
-
-# ChromaDB
-chroma_db/
